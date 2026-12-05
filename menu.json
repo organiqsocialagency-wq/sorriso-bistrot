@@ -487,17 +487,8 @@
         "a": "7·12",
         "b": [
           "Canapa"
-        ]
-      },
-      {
-        "n": "La Campione del Mondo",
-        "pc": "€15",
-        "pg": "€17",
-        "d": "Vincitrice del Campionato Mondiale 2021 presso Gianni al Vesuvio, Napoli, categoria Grand Gourmet. Sette ingredienti su impasto di canapa bio, naturalmente gluten free. Giudicata la migliore.",
-        "a": "7",
-        "b": [
-          "Mondiale 2021"
-        ]
+        ],
+        "award": "Premiata al Mondiale"
       }
     ]
   },

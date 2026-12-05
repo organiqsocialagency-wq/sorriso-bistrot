@@ -25,6 +25,7 @@ icons={
 'pin':'<path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/>',
 'play':'<path d="m9 5 11 7-11 7Z"/>',
 'bag':'<path d="M5 7h14l1 14H4L5 7Zm4 0V5a3 3 0 0 1 6 0v2"/>',
+'medal':'<circle cx="12" cy="15" r="6"/><path d="m8 10-4-7h5l4 6m3 1 4-7h-5l-3 5.5"/><circle cx="12" cy="15" r="2.5"/>',
 'check':'<path d="m5 12 4 4L19 6"/>',
 'grain':'<path d="M12 22V3m0 7C5 10 4 5 5 3c5 0 7 3 7 7Zm0 6c7 0 8-5 7-7-5 0-7 3-7 7Zm0 4c-7 0-8-5-7-7 5 0 7 3 7 7Z"/>',
 'pumpkin':'<path d="M12 6c-8-5-13 14-4 15 2 1 6 1 8 0 9-1 4-20-4-15Zm0 0c-5 0-5 15 0 15s5-15 0-15Zm0 0c-1-3 0-4 2-5"/>',
@@ -164,7 +165,10 @@ for cat in data:
         else:
             prices=f'<div class="product-price"><b>{esc(pg or pc)}</b><span>{"Classica e senza glutine" if pg else ""}</span></div>'
         gluten_free_badge = f'<span class="product-gf-badge" lang="en">{ico("check")}Gluten free</span>' if cat["id"] in ("antipasti", "dolci") else ""
-        s+=f'<article class="product" id="{item_id(cat["id"],n)}" data-search="{esc((n+" "+d).lower())}">{ph(n,key=cat["id"]+"/"+n)}<div class="product-copy">{gluten_free_badge}<h3>{esc(n)}</h3><p>{esc(d)}</p><p class="allergens">Allergeni: {esc(it["a"]) if it["a"] else "chiedere allo staff"}</p>{prices}</div></article>'
+        award = it.get('award')
+        award_badge = f'<span class="product-award">{ico("medal")}{esc(award)}</span>' if award else ''
+        product_class = 'product product-awarded' if award else 'product'
+        s+=f'<article class="{product_class}" id="{item_id(cat["id"],n)}" data-search="{esc((n+" "+d).lower())}">{ph(n,key=cat["id"]+"/"+n)}<div class="product-copy">{gluten_free_badge}{award_badge}<h3>{esc(n)}</h3><p>{esc(d)}</p><p class="allergens">Allergeni: {esc(it["a"]) if it["a"] else "chiedere allo staff"}</p>{prices}</div></article>'
     s+='</div></section>'
 s+='''</div></section><section class="wrap menu-notes"><h2>Ingredienti e allergeni</h2><p><strong>Impasti senza glutine:</strong> senza frumento deglutinato, senza lattosio e senza proteine del latte. Le indicazioni si riferiscono agli impasti; per condimenti e altri prodotti consulta gli allergeni di ciascuna proposta.</p><p>1 Glutine · 2 Crostacei · 3 Uova · 4 Pesce · 5 Arachidi · 6 Soia · 7 Latte · 8 Frutta a guscio · 9 Sedano · 10 Senape · 11 Sesamo · 12 Anidride solforosa e solfiti · 13 Lupino · 14 Molluschi.</p><p>L’impasto classico contiene glutine. Le indicazioni sono riprese dal menù fornito; in caso di celiachia o allergie chiedi conferma al personale prima di ordinare. Il menù di origine riporta la possibile presenza di tracce per contaminazione.</p><p>Extra: ingrediente €1 · salsiccia €1,50 · prosciutto €2 · cornicione ricotta €2 · senza lattosio €1,50 · impasto canapa bio €2. Verifica le varianti disponibili con il locale.</p><a class="button" href="./?servizio=asporto#prenota">Ordina d’asporto ↗</a></section></main>'''+footer()
 (P/'menu.html').write_text(s)
