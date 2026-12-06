@@ -442,3 +442,46 @@
  line-height: 1.5;
 }
 .product-award svg { width: 18px; height: 18px; flex: 0 0 18px; stroke-width: 1.6; }
+
+/* AIC program information on the homepage. */
+.hero-aic {
+ display: inline-flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ align-items: center;
+ gap: 8px;
+ margin: 0 0 16px;
+ padding: 6px 12px 6px 6px;
+ min-height: 44px;
+ border: 1px solid var(--line);
+ border-radius: 999px;
+ background: var(--beige);
+ color: var(--brown);
+ font-size: 13px;
+ font-weight: 600;
+ text-decoration: none;
+}
+.hero-aic:hover { text-decoration: underline; text-underline-offset: 3px; }
+.hero-aic-label {
+ padding: 3px 9px;
+ border-radius: 999px;
+ background: var(--brown);
+ color: var(--cream);
+ letter-spacing: .06em;
+}
+.aic-panel {
+ display: grid;
+ grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+ gap: clamp(18px, 4vw, 56px);
+ margin-top: clamp(32px, 6vw, 72px);
+ padding: clamp(22px, 4vw, 50px);
+ border: 1px solid var(--line);
+ border-radius: 16px;
+ background: var(--beige);
+}
+.aic-panel h2 { margin: 0; font-size: clamp(26px, 4vw, 42px); }
+.aic-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.aic-links a { min-height: 44px; }
+@media (max-width: 720px) {
+ .aic-panel { grid-template-columns: minmax(0, 1fr); }
+}

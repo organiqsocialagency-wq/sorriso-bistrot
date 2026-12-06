@@ -18,7 +18,7 @@ def restaurant(site_url, media, socials):
     return {
         '@type': 'Restaurant', '@id': site_url + '/#ristorante',
         'name': 'Sorriso Bistrot', 'url': site_url + '/',
-        'description': 'Pizzeria a Roma San Basilio, in Via Sarnano 4. Pizza classica napoletana e impasti senza glutine di nostra produzione, preparati in un laboratorio separato. Tavoli, asporto e consegna a domicilio.',
+        'description': 'Pizzeria a Roma San Basilio, in Via Sarnano 4. Pizza classica napoletana e impasti senza glutine di nostra produzione, preparati in un laboratorio separato. Locale aderente al programma Alimentazione Fuori Casa (AFC) dell’Associazione Italiana Celiachia (AIC). Tavoli, asporto e consegna a domicilio.',
         'telephone': '+393455834226',
         'address': {'@type': 'PostalAddress', 'streetAddress': 'Via Sarnano 4', 'postalCode': '00156', 'addressLocality': 'Roma', 'addressRegion': 'Lazio', 'addressCountry': 'IT'},
         'geo': {'@type': 'GeoCoordinates', 'latitude': 41.9391098, 'longitude': 12.5781278},
