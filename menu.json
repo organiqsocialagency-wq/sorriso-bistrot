@@ -105,6 +105,38 @@
         "d": "Friarielli e salsiccia, oppure provola e prosciutto. La street food di Napoli, servita con orgoglio.",
         "a": "7",
         "b": []
+      },
+      {
+        "n": "Tomino Piemontese · Miele, noci e speck",
+        "pc": "€9",
+        "pg": null,
+        "d": "Un equilibrio di sapori tra la dolcezza del miele, la croccantezza delle noci e le note affumicate dello speck.",
+        "a": "7·8",
+        "b": []
+      },
+      {
+        "n": "Tomino Piemontese · Tartufo e porcini",
+        "pc": "€9",
+        "pg": null,
+        "d": "Tomino cremoso e fondente, arricchito dal sapore intenso dei porcini e dall’aroma del tartufo.",
+        "a": "7",
+        "b": []
+      },
+      {
+        "n": "Tomino Piemontese · Friarielli e Pachino",
+        "pc": "€9",
+        "pg": null,
+        "d": "La cremosità del tomino incontra il gusto deciso dei friarielli e la dolcezza dei pomodorini Pachino.",
+        "a": "7",
+        "b": []
+      },
+      {
+        "n": "Tomino Piemontese · Melanzane, pomodoro e basilico",
+        "pc": "€9",
+        "pg": null,
+        "d": "Tomino fondente accompagnato da melanzane, pomodoro e basilico fresco, per un connubio di sapori mediterranei.",
+        "a": "7",
+        "b": []
       }
     ]
   },

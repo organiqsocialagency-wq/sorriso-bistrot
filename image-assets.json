@@ -1643,5 +1643,73 @@
         "height": 720
       }
     ]
+  },
+  "antipasti/Tomino Piemontese · Miele, noci e speck": {
+    "id": "antipasti-tomino-miele-noci-speck",
+    "name": "Tomino Piemontese · Miele, noci e speck",
+    "illustrative": true,
+    "variants": [
+      {
+        "src": "img/generated/antipasti-tomino-miele-noci-speck-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "img/generated/antipasti-tomino-miele-noci-speck-960.webp",
+        "width": 960,
+        "height": 720
+      }
+    ]
+  },
+  "antipasti/Tomino Piemontese · Tartufo e porcini": {
+    "id": "antipasti-tomino-tartufo-porcini",
+    "name": "Tomino Piemontese · Tartufo e porcini",
+    "illustrative": true,
+    "variants": [
+      {
+        "src": "img/generated/antipasti-tomino-tartufo-porcini-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "img/generated/antipasti-tomino-tartufo-porcini-960.webp",
+        "width": 960,
+        "height": 720
+      }
+    ]
+  },
+  "antipasti/Tomino Piemontese · Friarielli e Pachino": {
+    "id": "antipasti-tomino-friarielli-pachino",
+    "name": "Tomino Piemontese · Friarielli e Pachino",
+    "illustrative": true,
+    "variants": [
+      {
+        "src": "img/generated/antipasti-tomino-friarielli-pachino-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "img/generated/antipasti-tomino-friarielli-pachino-960.webp",
+        "width": 960,
+        "height": 720
+      }
+    ]
+  },
+  "antipasti/Tomino Piemontese · Melanzane, pomodoro e basilico": {
+    "id": "antipasti-tomino-melanzane-pomodoro-basilico",
+    "name": "Tomino Piemontese · Melanzane, pomodoro e basilico",
+    "illustrative": true,
+    "variants": [
+      {
+        "src": "img/generated/antipasti-tomino-melanzane-pomodoro-basilico-480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "img/generated/antipasti-tomino-melanzane-pomodoro-basilico-960.webp",
+        "width": 960,
+        "height": 720
+      }
+    ]
   }
 }
