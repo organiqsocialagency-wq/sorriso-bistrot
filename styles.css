@@ -484,3 +484,27 @@
 @media (max-width: 720px) {
  .aic-panel { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* External content is inert before the visitor's choice. Keep the existing page palette and media geometry. */
+.media-banner[hidden], [data-media-preferences][hidden], iframe[data-embed-provider][hidden], .social-player-fallback[hidden]{display:none}
+.media-banner,.media-settings{border:1px solid var(--line);border-radius:16px;background:var(--cream);color:var(--ink);box-shadow:0 12px 40px #2b160e33;padding:18px 22px}
+.media-banner{position:fixed;z-index:90;inset:auto 16px 16px auto;width:min(440px,calc(100% - 32px));max-height:calc(100dvh - 100px);overflow:auto;font-size:13px}
+.media-summary{position:relative;padding-inline-end:29px}
+.media-summary p,.media-settings p{margin:8px 0 14px}
+.media-dismiss{position:absolute;top:0;right:0;border:1px solid var(--line);background:transparent;color:currentColor;border-radius:6px;min-width:32px;min-height:32px;font-size:20px;line-height:1;cursor:pointer}
+.media-settings{position:fixed;width:min(540px,calc(100% - 32px));max-height:calc(100dvh - 30px)}
+.media-settings h2{margin:0 26px 8px 0;font-size:24px}.media-settings>.media-dismiss{top:12px;right:12px}
+.media-settings::backdrop{background:#25160daa}
+.media-settings fieldset{margin-top:13px;padding:12px;border:1px solid var(--line)}.media-settings label{display:block;margin:10px 0}.media-settings input{accent-color:var(--brown)}
+.media-actions,.legal-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.media-actions .button{flex:1 1 auto;text-align:center;justify-content:center}.media-actions .button:focus-visible,.media-dismiss:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.legal-links{gap:16px}.legal-links button,.media-map-button,.social-player-fallback button{border:0;background:transparent;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;padding:5px 0}
+.social-player-fallback button{font-size:13px}.social-player-fallback span{max-width:26ch}
+.legal-notice{max-width:850px}.legal-notice section{margin:32px 0}.legal-notice h2{font-size:clamp(23px,3vw,34px)}
+.legal-notice a,.media-banner p a,.media-settings p a,.booking-form .fine a,.promo-dialog .fine a{text-decoration:underline}
+.map-preview iframe[hidden]+.map-preview-link{background:radial-gradient(ellipse at center,#fbf7f2,#e9e2d9)}
+@media(max-width:700px){.media-banner{inset:auto 12px 75px;width:auto;padding:14px 16px}.legal-links{gap:10px}.media-settings{padding:18px}}
+[data-runtime-form]{display:contents}
+[data-runtime-form]:disabled{display:none}
+.media-settings label{display:flex;align-items:flex-start;gap:12px;min-height:26px;margin:12px 0;font-size:13px;font-weight:600;line-height:1.55}
+.media-settings input[type="checkbox"]{appearance:auto;display:inline-block;flex:0 0 18px;width:18px;height:18px;padding:0;margin:1px 0 0;border-radius:4px;box-shadow:none}

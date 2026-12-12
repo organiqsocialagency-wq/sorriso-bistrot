@@ -1,0 +1,29 @@
+<section id="media-banner" class="media-banner" aria-labelledby="media-banner-title" hidden>
+  <div class="media-summary">
+    <strong id="media-banner-title">Contenuti di terze parti</strong>
+    <button class="media-dismiss" type="button" aria-label="Chiudi senza accettare" data-media-choice="reject">×</button>
+    <p>La mappa e i video di Google Maps, Instagram e TikTok sono disattivati finché non li accetti. Se li attivi, questi servizi ricevono dati di navigazione e possono usare cookie. <a href="privacy.html#contenuti-esterni">Maggiori informazioni</a>.</p>
+  </div>
+  <div class="media-actions">
+    <button type="button" class="button small" data-media-choice="reject">Rifiuta</button>
+    <button type="button" class="button small" data-media-choice="accept">Accetta</button>
+    <button type="button" class="button outline small" data-media-preferences>Personalizza</button>
+  </div>
+</section>
+<dialog id="media-settings" class="media-settings" aria-labelledby="media-settings-title">
+  <button type="button" class="media-dismiss" aria-label="Chiudi senza accettare" data-media-cancel>×</button>
+  <h2 id="media-settings-title">Preferenze per i contenuti esterni</h2>
+  <p>Scegli quali servizi possono caricare contenuti nel sito. Puoi cambiare scelta o revocarla dal fondo di ogni pagina.</p>
+  <fieldset>
+    <legend>Servizi facoltativi</legend>
+    <label><input type="checkbox" value="maps"> Google Maps — mostra la mappa del locale</label>
+    <label><input type="checkbox" value="instagram"> Instagram — mostra i video incorporati</label>
+    <label><input type="checkbox" value="tiktok"> TikTok — mostra i video incorporati</label>
+  </fieldset>
+  <p><a href="privacy.html#contenuti-esterni">Privacy e contenuti esterni</a></p>
+  <div class="media-actions">
+    <button type="button" class="button small" data-media-choice="reject">Rifiuta tutto</button>
+    <button type="button" class="button small" data-media-choice="accept">Accetta tutto</button>
+    <button type="button" class="button outline small" data-media-choice="save">Salva preferenze</button>
+  </div>
+</dialog>
